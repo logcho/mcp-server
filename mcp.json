@@ -1,0 +1,10 @@
+{
+    "mcpServers": {
+        "my-local-modulo-server": {
+            "command": "/Users/loganchoi/Desktop/mcp-server/.venv/bin/python3",
+            "args": [
+                "/Users/loganchoi/Desktop/mcp-server/server.py"
+            ]
+        }
+    }
+}
